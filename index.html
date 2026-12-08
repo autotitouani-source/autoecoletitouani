@@ -338,10 +338,51 @@ footer{background:var(--dark2);border-top:1px solid rgba(255,255,255,.05);
 }
 html, body { overflow-x: hidden; }
 
+/* Corrected mobile layout: keep this CSS inside the style block. */
 @media (max-width: 768px) {
-  .hero-stats {
-    transform: translateY(110px);
+  #hero {
+    min-height: 700px;
+    height: auto;
+    padding: 100px 0 190px;
   }
+  .hero-content {
+    width: 100%;
+    padding: 0 20px;
+  }
+  .hero-title {
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
+    line-height: 1.12;
+    letter-spacing: -1px;
+    overflow-wrap: anywhere;
+  }
+  .hero-title .ar {
+    font-size: clamp(1.6rem, 7vw, 2.5rem);
+  }
+  .hero-stats {
+    left: 20px;
+    right: 20px;
+    bottom: 28px;
+    gap: 18px 24px;
+    transform: none;
+  }
+  .stat-n { font-size: 1.6rem; }
+  .stat-l { font-size: .65rem; }
+  .sec { padding: 64px 20px; }
+  .sec-title { font-size: clamp(1.6rem, 7vw, 2.3rem); }
+  .sec-sub { max-width: 100%; }
+  .veh-track { gap: 14px; }
+  .veh-card { flex-basis: min(82vw, 340px); }
+  .ft-grid { grid-template-columns: 1fr; }
+  .ft-bottom { flex-direction: column; gap: 10px; text-align: center; }
+  img, video, iframe { max-width: 100%; }
+}
+
+@media (max-width: 420px) {
+  .hero-eyebrow { font-size: .62rem; padding: 6px 12px; }
+  .hero-content { padding: 0 16px; }
+  .hero-stats { left: 16px; right: 16px; gap: 14px; }
+  .stat-n { font-size: 1.4rem; }
+  .sec { padding-left: 16px; padding-right: 16px; }
 }
 </style>
 </head>
